@@ -1,9 +1,4 @@
 <div>
-   <p>
-      <a href="">
-         <img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/b22f63a5-6df4-45b3-89cc-ada4fafaddda" />
-      </a>
-   </p>
    <p align="right">
       <a href=""><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>&nbsp;
       <a href=""><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>&nbsp;
@@ -46,16 +41,6 @@
 🏗️ Arquitetura e Boas Práticas — Interesse contínuo em organização de código, arquitetura de software, performance, segurança e desenvolvimento de aplicações escaláveis.
 
 ##
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-74zg.vercel.app/api/top-langs/?username=freesheets&layout=compact&langs_count=15&hide_border=true&title_color=000&text_color=000&bg_color=default"
-       alt="Functional way is the right way"
-       style="margin-top:20px;"
-       height="280px"
-       width="40%" />
-</p>
 
 ## 🐍 Contribuições
 
